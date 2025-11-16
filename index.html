@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Mi Primera comunion" />
+    <meta property="og:description" content="Invitación a mi primera comunion" />
+    <meta property="og:type" content="website" />
+    <title>Mi Primera Comunion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Licorice&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=LXGW+WenKai+TC&family=Licorice&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=LXGW+WenKai+TC&family=Licorice&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="desktop-view">
+        <div class="desktop-container">
+            <div>Por favor abre la invitación desde tu celular</div>
+        </div>
+    </div>
+    <div class="container">
+        <audio class="audio-container" controls>
+            <source src="audio/yaNoEresPan.mp3" type="audio/mpeg">
+        </audio>
+        <img class="branch-up" src="images/ramas.webp" alt="" >
+        <img class="caliz-title" src="images/calizTitle.webp" alt="">
+        <div class="invitation-text">Me he preparado para recibir al Señor, y me encantaría compartirlo contigo</div>
+        <div class="invitation-text">Estás invitado a</div>
+        <div class="invitation-title">¡Mi primera comunión!</div>
+
+        <div class="invitation-text">ISABELLA SUAREZ MONTOYA</div>
+        <div class="date-container">
+            <div class="date">6</div>
+            <div class="date middle">Diciembre</div>
+            <div class="date">2025</div>
+        </div>
+        <div class="countdown-text">Sólo faltan</div>
+        <div class="countdown-container">
+            <div class="countdown"><b class="countdown-item" id="days">45</b> <br> <div class="countdown-item-text">Días</div></div>
+            <div class="countdown"><b class="countdown-item" id="hours">22</b> <br> <div class="countdown-item-text">Horas</div></div>
+            <div class="countdown"><b class="countdown-item" id="minutes">11</b> <br> <div class="countdown-item-text">Minutos</div></div>
+            <div class="countdown"><b class="countdown-item" id="seconds">2</b> <br> <div class="countdown-item-text">Segundos</div></div>
+        </div>
+    </div>
+    <div class="branch-container">
+        <img class="third-branch" src="images/ramas.webp" alt="">
+    </div>
+    <div class="container section-with-branch hide" id="ceremony-container">
+        <img class="wedding-rings" src="images/eucaristiaImg.webp" alt="">
+        <div class="title ceremony" >EUCARISTÍA</div>
+        <div class="ceremony-place" > Parroquia Santa Gertrudis <br> Parque principal - Envigado <br> <strong>10:00 AM</strong> </div>
+        <button class="button" onclick="openGoogleMaps('1')">Ver ubicación</button>
+    </div>
+    <img class="first-branch" src="images/ramas.webp" alt="">
+    <div class="container section-with-branch hide" id="reception-container">
+        <img class="champaign" src="images/receptionCandle.webp" alt="">
+        <div class="title" >RECEPCIÓN</div>
+        <div class="ceremony-place" >Salón de eventos Astorga <br> Guanteros - Envigado <br> Calle 38 sur #41-26 <br> <strong>12:00 PM</strong> </div>
+        <button class="button" onclick="openGoogleMaps()">Ver ubicación</button>
+    </div>
+    <div class="branch-container">
+        <img class="second-branch" src="images/ramas.webp" alt="">
+    </div>
+
+    <div class="container nosotros-section">
+        <div class="nosotros-container">
+            <div class="nosotros-flex" id="nosotros2">
+                <img class="nosotros-img" src="images/isa2.jpg" alt="">
+                <div class="nosotros-text"> Ayer, en mi bautizo, comencé un camino de fe</div>
+
+            </div>
+            <div class="nosotros-flex" id="nosotros3">
+                <div class="nosotros-text"> Hoy, en mi Primera Comunión, doy un paso más con Jesús en mi corazón</div>
+                <img class="nosotros-img" src="images/isa1.png" alt="" style="margin-right: 0px;">
+            </div>
+
+        </div>
+
+    </div>
+    <div class="container hide" id="gift-container">
+        <img class="gift-box" src="images/giftBox.webp" alt="">
+        <div class="title">LLUVIA DE SOBRES</div>
+    </div>
+
+    <div class="container">
+        <div class="invitation-bottom">¡Te espero!</div>
+    </div>
+    <div class="container footer">
+        <div class="footer-text">
+            "El que come mi carne y bebe mi sangre permanece en mí, y yo en él"
+            <br><br>(Juan 15:12)
+        </div>
+        <img class="footer-img" src="images/JesusFooter.webp" alt="">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
